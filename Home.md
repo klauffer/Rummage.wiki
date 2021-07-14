@@ -1,4 +1,4 @@
-#Welcome to the Rummage wiki!
+# Welcome to the Rummage wiki!
 
 ```csharp
 using Search;
