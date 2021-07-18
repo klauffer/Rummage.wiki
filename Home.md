@@ -6,7 +6,7 @@ using Search.FuzzySearch;
 
 public class Mediator : IMediator
 {
-    var searchEngine = new SearchEngine(FuzzySearchType.DamerauLevenshtein);
+    var searchEngine = new SearchEngine<int>(FuzzySearchType.DamerauLevenshtein);
     var result = await searchEngine.Search(searhTerm, LocalData);
 }
 
